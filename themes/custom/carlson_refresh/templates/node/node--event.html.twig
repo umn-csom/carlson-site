@@ -144,7 +144,11 @@
             {% endif %}
             {% if content.field_event_location|field_value is not empty %}
               <div class="d-flex flex-wrap d-lg-block">
-                <div class="event__details--label font-weight-semi-bold text-capitalize mr-1">Location: </div><div>{{ content.field_event_location }}</div>
+                <div class="event__details--label font-weight-semi-bold text-capitalize mr-1">Location: </div>
+                <div>
+                  {{ content.field_event_location }}
+                  {{ content.field_event_address }}
+                </div>
               </div>
             {% endif %}
           </div>
