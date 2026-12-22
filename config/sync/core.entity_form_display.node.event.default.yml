@@ -26,6 +26,7 @@ dependencies:
     - field.field.node.event.field_phone
     - field.field.node.event.field_section
     - node.type.event
+    - workflows.workflow.editorial
   module:
     - address
     - content_moderation
@@ -79,6 +80,7 @@ third_party_settings:
         - field_event_cost
         - field_google_map
         - field_event_location
+        - field_event_address
         - field_location_type
         - field_link
         - field_flexible_features
@@ -182,7 +184,7 @@ content:
     third_party_settings: {  }
   field_event_address:
     type: address_default
-    weight: 26
+    weight: 106
     region: content
     settings:
       wrapper_type: details
@@ -252,7 +254,7 @@ content:
     third_party_settings: {  }
   field_flexible_features:
     type: paragraphs
-    weight: 108
+    weight: 109
     region: content
     settings:
       title: Component
@@ -294,7 +296,7 @@ content:
     third_party_settings: {  }
   field_link:
     type: link_default
-    weight: 107
+    weight: 108
     region: content
     settings:
       placeholder_url: ''
@@ -302,7 +304,7 @@ content:
     third_party_settings: {  }
   field_location_type:
     type: options_select
-    weight: 106
+    weight: 107
     region: content
     settings: {  }
     third_party_settings: {  }
